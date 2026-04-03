@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Reset</title>
+
+    <link rel="stylesheet" href="../CSS-doc/style.css" />
+    <link rel="stylesheet" href="../CSS-doc/loginAndSignup.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+<body>
+    <div class="card">
+      <h2>Reset Password 🌙</h2>
+      <p class="subtitle">Your body, your rhythm</p>
+
+      <form id="resetPassword-form">
+        <input type="email" id="resetEmail" placeholder="Email" />
+
+        <button type="button" id="resetBtn">Reset</button>
+        <p class="redirect">
+          Remembered your password? <a href="/index.html">Login</a>
+      </form>
+
+      <p id="message"></p>
+    </div>
+
+    <script type="module" src="/Javascript-doc/reset.js"></script>
+</body>
+</html>

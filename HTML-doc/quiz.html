@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🩸 PCOSTracker</title>
+    <link rel="stylesheet" href="../CSS-doc/style.css" />
+    <link rel="stylesheet" href="../CSS-doc/" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a class="brand" href="#">PCOS<span>Tracker</span></a>
+
+        <ul class="nav-links">
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="calender.html">Tracker</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <button class="logout" id="logout">Log-out</button>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <div class="quiz-section">
+        <div class="quiz active" id="intro-screen">
+          <h1 class="intro-head">
+            The Hidden Hormonal Disorder No One Talks About 🩺
+          </h1>
+
+          <article class="quiz-essay">
+            <p>
+              Polycystic Ovary Syndrome (PCOS) is a hormonal condition that
+              affects an estimated 1 in 10 women and people with ovaries
+              globally — yet many don’t even know they have it. PCOS is caused
+              by a hormonal imbalance, especially higher-than-normal levels of
+              androgens, commonly called “male hormones.” These hormones
+              interfere with ovulation, which is why many people with PCOS
+              experience irregular, delayed, or missing periods.
+            </p>
+
+            <p>
+              But PCOS isn’t just about periods — it affects multiple systems in
+              the body. Because hormones control more than just reproduction,
+              PCOS can impact skin, weight, hair growth, mood, metabolism, and
+              even long-term health risks. Some people experience acne, weight
+              gain, hair thinning on the scalp, or hair growth on areas like the
+              chin or chest. Others struggle more with fatigue, anxiety, or mood
+              swings, especially before their period.
+            </p>
+
+            <p>
+              A major part of PCOS is insulin resistance — when the body
+              struggles to use insulin properly. This can lead to sugar
+              cravings, sudden hunger, difficulty losing weight, and a higher
+              risk of developing type 2 diabetes in the future. Not everyone
+              with PCOS is overweight, but even lean individuals can have
+              insulin resistance.
+            </p>
+
+            <p>
+              Doctors diagnose PCOS based on three main signs: irregular
+              periods, high androgen levels (seen in symptoms or bloodwork), or
+              “polycystic” ovaries seen in an ultrasound — though having cysts
+              is not actually required to be diagnosed. In fact, many people
+              with PCOS don’t have visible cysts at all.
+            </p>
+
+            <p>
+              PCOS has no permanent “cure,” but it is highly manageable.
+              Lifestyle habits such as balanced nutrition, strength training,
+              stress management, and getting enough sleep can help regulate
+              hormones naturally. Some may also use hormonal birth control or
+              medications that improve insulin sensitivity or induce ovulation
+              if trying to conceive.
+            </p>
+
+            <p>
+              PCOS is not caused by being unhealthy, and it is not anyone’s
+              fault. Genetics play a big role, and it can run in families. Early
+              awareness and proper management can lower the risk of future
+              conditions like diabetes, high cholesterol, infertility
+              challenges, and even anxiety or depression.
+            </p>
+
+            <p>
+              Most importantly — PCOS does not limit a person’s worth, beauty,
+              or future. Understanding it is the first step toward taking
+              control — not just of your cycle, but your entire health journey.
+            </p>
+          </article>
+
+          <button class="start-quiz" id="start-btn">Start quiz</button>
+        </div>
+
+        <div class="quiz" id="quiz-screen">
+          <div class="quiz-header">
+            <h2 id="question-text">Question goes here</h2>
+
+            <div class="quiz-info">
+              <p>
+                Question <span id="current-question">1</span> of
+                <span id="total-questions">10</span>
+              </p>
+
+              <p>Score: <span id="score">0</span></p>
+            </div>
+          </div>
+
+          <div id="answers-container" class="answers-container">
+            <!-- Answer buttons will be dynamically added here -->
+          </div>
+        </div>
+
+        <div class="quiz" id="result-screen">
+          <h2 class="result-head">Quiz Completed!</h2>
+
+          <p id="usersName"></p><br>
+
+          <p class="result-text">
+            Your Score: <span id="final-score">0</span> out of
+            <span id="max-score">10</span>
+          </p>
+
+          <p class="result-interpretation" id="score-interpretation"></p>
+          
+          <button class="restart-quiz" id="restart-btn">Retake Quiz</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>&copy; 2025 PeriodTracker. All rights reserved.</p>
+    </footer>
+
+    <script src="../Javascript-doc/script.js"></script>
+    <script type="module" src="../Javascript-doc/logout.js"></script>
+  </body>
+</html>

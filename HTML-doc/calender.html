@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🩸 PCOSTracker</title>
+    <link rel="stylesheet" href="../CSS-doc/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <a class="brand" href="#">PCOS<span>Tracker</span></a>
+
+        <ul class="nav-links">
+          <li><a href="home.html" class="active">Home</a></li>
+          <li><a href="calender.html">Tracker</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <button class="logout" id="logout">Log-out</button>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="tracker-container">
+      <div class="tracker-form">
+        <h2 class="form-title">Period Tracker Setup</h2>
+        <form id="periodForm">
+          <div class="form-group">
+            <label for="lastPeriod">Last Period Start</label>
+            <input type="date" id="lastPeriod" required />
+          </div>
+          <div class="form-group">
+            <label for="cycleLength">Cycle Length (days)</label>
+            <input type="number" id="cycleLength" value="28" />
+          </div>
+          <div class="form-group">
+            <label for="periodLength">Period Length (days)</label>
+            <input type="number" id="periodLength" value="5" />
+          </div>
+          <button type="submit" class="calculate-btn">Log Period</button>
+        </form>
+      </div>
+
+      <div class="calendar-container">
+        <div class="calendar-header">
+          <button id="prevMonth">❮</button>
+          <div id="monthYear"></div>
+          <button id="nextMonth">❯</button>
+        </div>
+
+        <div class="calendar-days">
+          <div class="day-name">Sun</div>
+          <div class="day-name">Mon</div>
+          <div class="day-name">Tue</div>
+          <div class="day-name">Wed</div>
+          <div class="day-name">Thur</div>
+          <div class="day-name">Fri</div>
+          <div class="day-name">Sat</div>
+        </div>
+
+        <div id="calendarDates" class="calendar-dates"></div>
+        <div id="overlay" class="overlay"></div>
+        <div id="dayPopup" class="day-popup">
+          <h3 id="popupDate">Date</h3>
+          <textarea
+            id="symptomsInput"
+            placeholder="Add symptoms or notes..."
+          ></textarea>
+          <button id="savePopup">Save</button>
+          <button id="closePopup">Close</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="chartAndQuotes">
+      <div class="quotes">
+        <h2 class="quote-head">Did You Know?</h2>
+        <p id="quoteText" class="quote-text"></p>
+      </div>
+
+      <div id="chartContainer">
+        <h2 class="chart-head">CHART</h2>
+        <canvas
+          id="irregularityChart"
+          class="chart"
+          width="600"
+          height="200"
+        ></canvas>
+      </div>
+    </section>
+
+    <button id="resetBtn" class="resetBtn">Reset</button>
+
+    <footer class="footer">
+      <p>&copy; 2025 PeriodTracker. All rights reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="../Javascript-doc/calender.js"></script>
+    <script type="module" src="../Javascript-doc/logout.js"></script>
+  </body>
+</html>

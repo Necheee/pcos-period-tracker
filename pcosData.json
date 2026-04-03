@@ -1,0 +1,118 @@
+{
+  "quotes": [
+  "Did you know PCOS is one of the most common endocrine conditions, yet many people live with it for years before receiving a clear diagnosis or proper support?",
+  "Did you know PCOS doesn’t look the same for everyone? Symptoms vary widely, which is why comparing experiences often creates confusion instead of clarity.",
+  "Did you know insulin resistance plays a role in PCOS for many people, even those who appear thin or physically active?",
+  "Did you know lifestyle changes can improve PCOS symptoms for some people, while others also need medical care or hormonal support?",
+  "Did you know irregular periods don’t always mean PCOS, but they are one of the most common signs doctors investigate?",
+  "Did you know PCOS affects hormones, not your worth, femininity, or identity as a person?",
+  "Did you know managing stress can reduce some PCOS symptoms because cortisol directly interacts with reproductive and metabolic hormones?",
+  "Did you know you can have PCOS even if no cysts appear on your ovaries during scans?",
+  "Did you know PCOS can affect mood and mental health because hormones influence brain chemistry and emotional regulation?",
+  "Did you know people with PCOS often produce higher levels of androgens, which can affect skin, hair growth, and cycles?",
+  "Did you know consistent sleep patterns can support hormone balance and insulin regulation in people with PCOS?",
+  "Did you know PCOS can cause frequent fatigue because the body works harder to maintain internal hormonal balance?",
+  "Did you know PCOS is a long-term condition, but many people learn to manage symptoms successfully over time?",
+  "Did you know tracking cycles and symptoms helps people with PCOS recognize patterns unique to their own bodies?",
+  "Did you know having PCOS does not automatically mean infertility, and many people conceive naturally or with assistance?",
+  "Did you know low-grade inflammation is linked to PCOS, which is why gentle, sustainable habits often help?",
+  "Did you know someone can appear healthy externally while silently managing PCOS-related challenges internally?",
+  "Did you know small, consistent daily habits often impact PCOS symptoms more than extreme lifestyle changes?",
+  "Did you know PCOS can affect skin differently, sometimes causing oiliness, acne, dryness, or sensitivity?",
+  "Did you know cravings can feel stronger with PCOS because insulin influences hunger and blood sugar regulation?",
+  "Did you know PCOS is not caused by laziness or lack of discipline, but by complex hormonal interactions?",
+  "Did you know androgen sensitivity in PCOS can lead to hair growth in unexpected areas or scalp thinning?",
+  "Did you know gentle exercise supports PCOS by improving hormone balance rather than focusing only on weight loss?",
+  "Did you know it’s possible to have regular periods and still meet the diagnostic criteria for PCOS?",
+  "Did you know learning your body’s rhythms makes living with PCOS feel less overwhelming over time?",
+  "Did you know PCOS symptoms can change across different life stages, including adolescence and adulthood?",
+  "Did you know tracking symptoms helps separate PCOS-related changes from everyday hormonal fluctuations?",
+  "Did you know PCOS management is highly personal, and what works for one person may not work for another?",
+  "Did you know understanding PCOS reduces self-blame and replaces confusion with informed self-awareness?",
+  "Did you know knowledge and consistency often matter more than perfection when managing PCOS long term?"
+]
+,
+
+  "quizQuestions": [
+    {
+      "question": "What does PCOS stand for?",
+      "options": [
+        "Polycystic Ovary Syndrome",
+        "Post Cycle Ovarian Shift",
+        "Primary Cystic Ovarian Syndrome",
+        "Polyglucose Ovarian System"
+      ],
+      "correctAnswer": "Polycystic Ovary Syndrome"
+    },
+    {
+      "question": "What type of condition is PCOS?",
+      "options": [
+        "An immune system disease",
+        "A hormonal disorder",
+        "A digestive problem",
+        "A bone-related condition"
+      ],
+      "correctAnswer": "A hormonal disorder"
+    },
+    {
+      "question": "About how many people with ovaries are estimated to have PCOS worldwide?",
+      "options": ["1 in 10", "1 in 100", "1 in 50", "1 in 500"],
+      "correctAnswer": "1 in 10"
+    },
+    {
+      "question": "Which hormone is typically higher in people with PCOS?",
+      "options": ["Androgens", "Estrogen", "Progesterone", "Serotonin"],
+      "correctAnswer": "Androgens"
+    },
+    {
+      "question": "What does PCOS often interfere with in the menstrual cycle?",
+      "options": ["Ovulation", "Uterus size", "Cramps intensity", "Menstrual blood color"],
+      "correctAnswer": "Ovulation"
+    },
+    {
+      "question": "Which menstrual pattern is common in PCOS?",
+      "options": [
+        "Very frequent periods every week",
+        "Irregular or skipped periods",
+        "Periods that always last exactly 2 days",
+        "Fixed 28-day cycles with no change"
+      ],
+      "correctAnswer": "Irregular or skipped periods"
+    },
+    {
+      "question": "Which of the following is TRUE about PCOS?",
+      "options": [
+        "It can affect skin, hormones, and metabolism",
+        "It only affects periods and nothing else",
+        "It is a type of infection",
+        "It always causes pain during periods"
+      ],
+      "correctAnswer": "It can affect skin, hormones, and metabolism"
+    },
+    {
+      "question": "Which skin-related symptom may appear due to PCOS?",
+      "options": ["Acne or oily skin", "Sunburn", "Random bruising", "Blue skin patches"],
+      "correctAnswer": "Acne or oily skin"
+    },
+    {
+      "question": "What is hirsutism commonly seen in PCOS?",
+      "options": [
+        "Extra hair growth on areas like chin or chest",
+        "Complete hair loss on the entire body",
+        "Random hair turning white",
+        "Itchy scalp only"
+      ],
+      "correctAnswer": "Extra hair growth on areas like chin or chest"
+    },
+    {
+      "question": "What is insulin resistance?",
+      "options": [
+        "When the body struggles to use insulin properly",
+        "When the body produces too much insulin for fun",
+        "A condition where insulin makes you sleepy",
+        "When insulin is only needed during pregnancy"
+      ],
+      "correctAnswer": "When the body struggles to use insulin properly"
+    }
+  ]
+}
